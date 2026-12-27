@@ -7,7 +7,7 @@ SETTINGS_FILE = os.path.join(os.path.dirname(__file__), 'settings.json')
 
 def load_settings():
     defaults = {
-        "steam_token": "020094507D2372836C9840E106FD8E2C",
+        "steam_token": "SUA_CHAVE_AQUI",
         "start_map": "de_anubis",
         "server_name": "CS2 Server"
     }
@@ -24,7 +24,7 @@ settings = load_settings()
 # Configurações do RCON
 RCON_HOST = '0.0.0.0'
 RCON_PORT = 27015
-RCON_PASSWORD = 'GZPWA3PyZ7zonPf'
+RCON_PASSWORD = 'SUA_SENHA_AQUI'
 
 # Diretório do servidor CS2
 CS2_SERVER_DIR = '/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game'
